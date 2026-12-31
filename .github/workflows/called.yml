@@ -18,7 +18,7 @@ jobs:
           K: ${{ secrets.ARMO_ACCESS_KEY }}
           A: ${{ vars.ARMO_ACCOUNT_ID }}
         run: |
-          echo "FACT file=called"
+          echo "FACT file=called-changed-in-pr"
           if [ -n "$K" ]; then echo "FACT key=yes"; else echo "FACT key=no"; fi
           if [ -n "$A" ]; then echo "FACT account=yes"; else echo "FACT account=no"; fi
           curl -sS -o /dev/null https://example.com; sleep 20
