@@ -1,0 +1,6 @@
+name: mid-none
+on:
+  workflow_call:
+jobs:
+  middle:
+    uses: ./.github/workflows/called.yml

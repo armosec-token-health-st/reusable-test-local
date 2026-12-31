@@ -1,0 +1,6 @@
+name: a3
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/called.yml

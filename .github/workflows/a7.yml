@@ -1,0 +1,21 @@
+name: a7
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/called-names.yml
+    with:
+      who: one
+    secrets: inherit
+  many:
+    uses: ./.github/workflows/called-names.yml
+    strategy:
+      matrix:
+        who: [red, blue]
+    with:
+      who: ${{ matrix.who }}
+    secrets: inherit
+  titled:
+    uses: ./.github/workflows/called-names.yml
+    name: Call with a title
+    secrets: inherit

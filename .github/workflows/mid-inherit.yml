@@ -1,0 +1,7 @@
+name: mid-inherit
+on:
+  workflow_call:
+jobs:
+  middle:
+    uses: ./.github/workflows/called.yml
+    secrets: inherit

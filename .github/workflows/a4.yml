@@ -1,0 +1,8 @@
+name: a4
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/called-declared.yml
+    secrets:
+      ARMO_ACCESS_KEY: ${{ secrets.ARMO_ACCESS_KEY }}

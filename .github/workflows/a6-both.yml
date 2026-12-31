@@ -1,0 +1,7 @@
+name: a6-both
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/mid-inherit.yml
+    secrets: inherit

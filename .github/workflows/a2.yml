@@ -1,0 +1,7 @@
+name: a2
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: $/.github/workflows/called.yml
+    secrets: inherit

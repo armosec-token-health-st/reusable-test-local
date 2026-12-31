@@ -1,0 +1,7 @@
+name: a6-first
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/mid-none.yml
+    secrets: inherit
